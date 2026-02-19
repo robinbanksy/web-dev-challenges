@@ -1,0 +1,20 @@
+h1 {
+    font-size: 30pt;
+    color: rebeccapurple;
+}
+
+.body-section {
+    font-size: 14pt;
+}
+
+.body-section .outro {
+    font-weight: bold;
+}
+
+footer {
+    color: gray;
+    font-size: 10pt;
+}
+
+
+

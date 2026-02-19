@@ -1,0 +1,44 @@
+* {
+    font-family: sans-serif;
+    scroll-behavior: smooth;
+}
+
+header {
+    margin-left: 3rem;
+    width: 150ch;
+    font-size: 16pt;
+}
+
+header h1 {
+    font-size: 40pt;
+    color: rgb(158, 78, 78);
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+nav {
+    margin-left: 3rem;
+    font-size: 18pt;
+}
+
+nav a {
+    text-decoration: none;
+    background-color: rgb(158, 78, 78);
+    color: white;
+    padding: 0.3rem;
+}
+
+section {
+    margin-left: 3rem;
+    width: 100ch;
+    font-size: 16pt;
+}
+
+section h2 {
+    font-size: 25pt;
+    color: rgb(158, 78, 78);
+}
+
+img {
+    width: 100ch;
+}

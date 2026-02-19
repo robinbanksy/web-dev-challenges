@@ -1,0 +1,88 @@
+:root {
+    --bg: #ebebeb;
+    --fg: #37373e;
+    --accent-green: #6aecba;
+    --accent-blue: #52bcf6;
+    --accent-red: #f65289;
+    --accent-gray: #bababa;
+}
+
+@font-face {
+    font-family: 'HoneyPigeon';
+    src: url(HoneyPigeon.ttf);
+}
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'HoneyPigeon';
+    color: var(--fg);
+}
+
+body {
+    background-color: var(--bg);
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+
+header {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 75ch;
+}
+
+header h1 {
+    font-size: 50pt;
+}
+
+.blurb {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 14pt;
+}
+
+.challenges-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 40rem;
+}
+
+.challenge-item {
+    padding: 1rem;
+    border-radius: 5px;
+    background-color: var(--accent-green);
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    text-decoration: none;
+    transition: all 200ms ease-out;
+}
+
+.challenge-item:hover {
+    transform: translateY(-5px);
+    background-color: rgb(218, 253, 254);
+}
+
+.challenge-item.inactive {
+    background-color: var(--accent-gray);
+    pointer-events: none;
+}
+
+.challenge-item.special {
+    background-color: var(--accent-red);
+}
+.challenge-item.special:hover {
+    background-color: rgb(255, 211, 218);
+}
+
+.challenge-title {
+    font-size: 30pt;
+}
+
