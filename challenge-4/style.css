@@ -1,0 +1,103 @@
+
+:root {
+    --main: #ff5555;
+    --dark: #ee5555;
+    --white: #f5f3f3;
+}
+
+@font-face {
+    font-family: 'gerhaus-italic';
+    src: url(./fonts/Gerhaus-Italic.otf);
+}
+
+@font-face {
+    font-family: 'gerhaus';
+    src: url(./fonts/Gerhaus-Regular.otf);
+}
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'gerhaus';
+}
+
+.hero {
+    background-color: var(--main);
+    color: var(--white);
+    display: flex;
+    min-height: 15vh;
+    padding: 3rem;
+    gap: 2rem;
+}
+
+.logo {
+    position: relative;
+    min-width: 5rem;
+    height: 5rem;
+    background-color: var(--white);
+    border-radius: 2.2rem;
+    transition: all 500ms ease-in-out;
+}
+.logo::before {
+    content: "";
+    position: absolute;
+    width: 3rem;
+    height: 3rem;
+    background-color: var(--dark);
+    top: calc(50% - 1.5rem);
+    left: calc(50% - 1.5rem);
+    transition: all 500ms ease-in-out;
+}
+.logo::after {
+    content: "";
+    position: absolute;
+    width: 3rem;
+    height: 3rem;
+    background-color: var(--main);
+    top: calc(50% - 1.5rem);
+    left: calc(50% - 1.5rem);
+    transform: rotate(45deg);
+    transition: all 1000ms ease-in-out;
+}
+.logo:hover {
+    transform: rotate(360deg) scale(110%);
+}
+
+.hero h1 {
+    font-size: 50pt;
+    font-family: 'gerhaus-italic';
+}
+
+.nav-bar {
+    display: flex;
+    min-height: 5vh;
+    background-color: var(--main);
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 1rem;
+    padding-left: 3rem;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.nav-bar a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 22pt;
+    transition: all 200ms ease-in-out;
+}
+.nav-bar a:hover {
+    transform: translateX(10px);
+}
+
+.images {
+    display: flex;
+    padding: 3rem;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.images img {
+    width: 180px;
+}
